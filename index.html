@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شجرة عائلة آل محمد</title>
+<meta name="description" content="ذرية الجد محمد والجدة عائشة والجدة فاطمة رحمهم الله">
+<meta property="og:type" content="website">
+<meta property="og:title" content="شجرة عائلة آل محمد">
+<meta property="og:description" content="ذرية الجد محمد والجدة عائشة والجدة فاطمة رحمهم الله">
+<meta property="og:url" content="https://al-mohammed-family-tree.github.io/">
+<meta property="og:image" content="https://al-mohammed-family-tree.github.io/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="شجرة عائلة آل محمد">
+<meta name="twitter:description" content="ذرية الجد محمد والجدة عائشة والجدة فاطمة رحمهم الله">
+<meta name="twitter:image" content="https://al-mohammed-family-tree.github.io/thumb.jpg">
+<meta name="theme-color" content="#163d30">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163d30'/%3E%3Cpath d='M29 54 L30.5 36 L33.5 36 L35 54Z' fill='%23a8741f'/%3E%3Ccircle cx='32' cy='22' r='12' fill='%232f7a5d'/%3E%3Ccircle cx='22' cy='30' r='9' fill='%232f7a5d'/%3E%3Ccircle cx='42' cy='30' r='9' fill='%232f7a5d'/%3E%3Ccircle cx='28' cy='19' r='3' fill='%2379bf9c' fill-opacity='.55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Aref+Ruqaa+Ink:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: دافئ وعائلي، هادي ومرتب
+   IDEA: المشجّر العائلي المطبوع اللي يتعلق في المجالس
+   PICTURE: جذع أخضر نازل من الجد والجدة، وتتفرع منه أغصان الأبناء بالترتيب
+   COLOUR and TYPE: أرضية رملية، أخضر نخلي غامق، ذهبي للتمييز؛ Aref Ruqaa للعنوان وPlex Arabic للنص
+   LAYOUT: عمود واحد، الجذر فوق، الأغصان تحت تنفتح وتتسكر، بحث وأرقام فوق */
+:root{color-scheme:light;--bg:#f4eddd;--card:#fffaf0;--ink:#1c2a22;--mut:#5e6a60;--g:#1f5240;--gd:#163d30;--au:#a8741f;--ln:#d9ccb0}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:900px;margin:0 auto}
+header{background:var(--gd);color:#f4eddd}
+h1{font:700 clamp(34px,7vw,52px)/1.15 "Aref Ruqaa",serif;margin:0 0 6px;text-wrap:balance}
+.sub{margin:0;color:#cfd8cc}
+.upd{margin:0 0 8px;font-size:8px;text-align:end;color:#cfd8cc;opacity:.75}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.st{background:rgba(255,255,255,.07);border-radius:12px;padding:10px 12px}
+.st b{display:block;font-size:clamp(24px,5vw,32px);line-height:1.1;color:#e8c27a}
+.st span{font-size:13px;color:#cfd8cc}
+.st:last-child{grid-column:1/-1}
+.note{margin:10px 0 0;font-size:13px;color:#cfd8cc}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.tools input{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--ln);background:var(--card);color:var(--ink);min-height:44px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:12px;border:1.5px solid var(--g);background:transparent;color:var(--g);cursor:pointer}
+button:hover{background:var(--g);color:var(--bg)}
+:focus-visible{outline:3px solid var(--au);outline-offset:2px}
+.root{background:var(--g);color:#fff;border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:center;text-align:center;position:relative;box-shadow:0 6px 0 var(--gd)}
+.root .p{display:flex;flex-direction:column}
+.root b{font:700 clamp(26px,5vw,34px)/1.2 "Aref Ruqaa",serif}
+.root small{font-size:13px;opacity:.85}
+.root .and{font-size:20px;opacity:.7}
+.tree{list-style:none;margin:0;padding:22px 0 0;padding-inline-start:34px;position:relative}
+.tree::before{content:"";position:absolute;inset-inline-start:12px;top:0;bottom:30px;width:6px;border-radius:3px;background:linear-gradient(var(--g),var(--au))}
+.tree>li{position:relative;margin-bottom:14px}
+.tree>li::before{content:"";position:absolute;inset-inline-start:-19px;top:30px;width:19px;height:4px;background:var(--g);border-radius:2px}
+details.br{background:var(--card);border:1.5px solid var(--ln);border-radius:16px;overflow:hidden}
+details.br[open]{border-color:var(--g)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;min-height:60px}
+summary::-webkit-details-marker{display:none}
+.no{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:var(--bg);font-weight:700}
+.nm{font-weight:700;font-size:19px;line-height:1.3}
+.sp{font-size:14px;color:var(--mut)}
+.ct{font-size:13px;color:var(--au);white-space:nowrap;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.ct i{font-style:normal;display:block;line-height:1;font-size:16px;color:var(--mut);transition:transform .2s}
+details[open] .ct i{transform:rotate(180deg)}
+.kids{list-style:none;margin:0;padding:4px 14px 14px;border-top:1px dashed var(--ln);display:grid;gap:8px}
+.kid{display:grid;gap:8px;padding:10px 12px;border-radius:10px;background:#f6efe0}
+.kh{display:flex;flex-direction:column;line-height:1.35}.nr{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.kc{font-size:13px;color:var(--au);white-space:nowrap}.kh .n{font-weight:600;font-size:17px}
+.gk{display:flex;align-items:flex-start;gap:8px}.gk .gl{padding-top:6px}.cl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;flex:1}.cl.fit{gap:3px}.cl.fit>span{font-size:13px;padding:2px 5px}.kh:not(:last-child){padding-bottom:8px;border-bottom:1px dotted var(--ln)}
+.cl>span{display:inline-block;line-height:1.5;font-size:14px;padding:2px 10px;border-radius:999px;border:1px solid var(--ln);background:var(--card)}
+.gk .gl{font-style:normal;color:var(--mut);font-size:13px;margin-inline-end:2px;white-space:nowrap}
+.gk .gw{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;padding:3px 10px;border-radius:14px;line-height:1.3}.gsp{font-size:11px;color:var(--mut)}.gsp i{font-style:normal}.gk b{font-weight:400}
+.spz{display:block;font-size:13px;line-height:1.5;color:var(--mut)}
+.hit{background:var(--au)!important;color:#fff!important;border-color:var(--au)!important;border-radius:6px;padding-inline:6px}
+.dim{opacity:.35}
+.empty{display:none;text-align:center;color:var(--mut);padding:20px}
+footer{color:var(--mut);font-size:13px;text-align:center}
+footer.band{padding-bottom:6px}.by{margin:0;text-align:end;margin-inline-end:calc(10px - max(5vw,16px))}.by .sig{display:inline-block;transform:rotate(-7deg) skewX(-5deg);padding:0 6px 4px 2px;opacity:.92}.by .ink{display:inline-block;font:700 11px/1.4 "Aref Ruqaa Ink","Aref Ruqaa",serif;color:var(--g);filter:url(#sgL)}
+@media(max-width:600px){.tools input{flex-basis:100%}.tools button{flex:1 1 0}.kids{padding-inline:10px}.kid{padding:10px}.stats{gap:8px}.st{padding:8px 8px}.st span{font-size:12px;line-height:1.3;display:block}.tree{padding-inline-start:26px}.tree::before{inset-inline-start:8px}.tree>li::before{inset-inline-start:-15px;width:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p class="upd">آخر تحديث : ٨ ديسمبر ٢٠٢٦</p>
+<h1>شجرة عائلة آل محمد</h1>
+<p class="sub">ذرية الجد محمد والجدة عائشة والجدة فاطمة رحمهم الله</p>
+<div class="stats" id="stats"></div>
+<p class="note">الأعداد للذرية فقط ، دون الأزواج والزوجات</p>
+</div></header>
+
+<main class="band"><div class="wrap">
+<div class="tools">
+<input id="q" type="search" placeholder="ابحث عن اسم…" aria-label="بحث عن اسم">
+<button id="openAll" type="button">فتح الكل</button>
+<button id="closeAll" type="button">إغلاق الكل</button>
+</div>
+<div class="root">
+<div class="p"><b>محمد</b><small>الجد · رحمه الله</small></div>
+<span class="and">و</span>
+<div class="p"><b>عائشة</b><small>الجدة · رحمها الله</small></div>
+<span class="and">و</span>
+<div class="p"><b>فاطمة</b><small>الجدة · رحمها الله</small></div>
+</div>
+<ul class="tree" id="tree"></ul>
+<p class="empty" id="empty">لا يوجد اسم مطابق</p>
+</div></main>
+
+<footer class="band"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="sgL" color-interpolation-filters="sRGB"><feFlood flood-color="#1f5240"/><feComposite in2="SourceAlpha" operator="in"/></filter><filter id="sgD" color-interpolation-filters="sRGB"><feFlood flood-color="#79bf9c"/><feComposite in2="SourceAlpha" operator="in"/></filter></svg><p class="by"><span class="sig"><span class="ink">معاذ العبدالله</span></span></p></footer>
+
+<script>
+{
+const D=[
+["صالح","m","منيرة العريني",[
+ ["عائشة",[["عبدالرحمن","",["عبدالله","ألما"]],["رقية","",["ألين","صالح"]],["محمد","",["ميلا"]],["سمية","",["لتين"]],"مشاري","ملا","جنى","رؤى","دنا"],"عبدالله العريني"],
+ ["حصة",["ياسر","منى","بارعة","عبدالله"],"سليمان العريني · رحمه الله"],
+ ["هذلول",["أرين","صالح","محمد","ميس","لمار","عبدالرحمن"],"حصة أباالخيل"],
+ ["مضاوي",["إبراهيم","أروى","عبدالله","رؤوم"],"عبدالرحمن الرميح · رحمه الله"],
+ ["أحمد",[["صالح","",["أحمد"]],"محمد","فداء"],"شايعة العريني"],
+ ["عبدالعزيز",["منيرة","نورة","مهرة","سلمان","فجر","زينة","هذلول"],"نورة السحيباني ، حصة الوابل"],
+ ["إبراهيم",["صالح","عبدالله","سعود"],"منيرة السحيباني"],
+ ["الجوهرة",["جود","عبدالله","أحمد","جنان","سرى","أسامة"],"وليد الحجاج"],
+ ["إسماعيل",["صالح","عبدالله","تولين"],"إيمان الأصقه"],
+ ["عبير",["عمر","ريم","هيثم","حسام","حسان","مهند","يوسف","خزامى"],"عصام الحجاج"],
+ ["هشام",[],"أفنان الأصقه"],
+ ["سماح",["إبراهيم","مساعد","فواز","سيرين","بتال"],"عبدالرحمن العريني"],
+ ["إدريس",["لينا","يارا"],"وجدان السلامة"],
+ ["أروى",["جمانة","شادن","رزان"],"صالح البركة"],
+ ["نجد",[]]
+],1],
+["منيرة","f","",[]],
+["رقية","f","علي الدليلان",[
+ ["حمد",["دنيا","راكان","جاسم","دينا","رائد"],"عبير الزيد"],
+ ["سهام",["زياد","جودي","وليد","فيصل"],"محمد الزامل"],
+ ["سامح",["رسيل","نواف","خزامى","أبرار","سلطان"],"عجايب الكبيّر"],
+ ["سميحة",["صالح","علي","مشعل","سيلا","تركي"],"خالد السكاكر"],
+ ["سحر",["لانا","غسان","دانة","غنى"],"وائل التويجري"],
+ ["سهى",["سعود"]],
+ ["صالح",["علي","ألماس"],"آلاء الصقر"],
+ ["محمد",[]]
+]],
+["هذلول","m","منيرة الهذلول",[
+ ["منيرة",[]],
+ ["تماضر",["ديما","هيفاء","فلوة","فهد"],"عبدالملك الهذلول"],
+ ["سمية",["الجوهرة","لمى","سارة"],"عبدالله الحضيف"],
+ ["مهند",[]],
+ ["سكينة",[]],
+ ["ميسون",["مشاعل"],"سليمان السياري"],
+ ["أحمد",[]]
+]],
+["حصة","f","",[["محمد",[]],["إبراهيم",[]],["غادة",["علياء","عبدالله","سلطان"],"محمد المحيميد"]]],
+["علي","m","حصة الوهيبي",[["أمل",["مشعل","لارا","راما","سارا"],"بندر السلامة"],["أشواق",["الجوهرة","إبراهيم"],"نجيب العمر"],["فاطمة",[],"","نورة الهذلول"],["محمد",[]],["شهد",[]]]],
+["عبدالله","m","لولوة الدامغ",[["حذيفة",["جوري","ريما","عبدالله"],"منال الجابر"],["ميمونة",[]],["أسامة",[]],["معاذ",[]],["محمد",[]],["بدور",[]]]]
+];
+const ar=n=>Number(n).toLocaleString('ar-SA');
+const pl=(n,one,two,few,many)=>n==1?one:n==2?two:`${ar(n)} ${n<11?few:many}`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,'').trim();
+let g2=0,g3=0,g4=0;
+const kl=(p,k)=>{const f=F.has(p),n=k.map(x=>Array.isArray(x)?x[0]:x);if(n.length===1)return F.has(n[0])?(f?'ابنتها':'ابنته'):(f?'ابنها':'ابنه');return n.every(x=>F.has(x))?(f?'بناتها':'بناته'):(f?'أبناؤها':'أبناؤه')};
+const gc2=(names,m1,f1,mp,fp,mpl,fpl)=>{const n=names.length,g=names.every(x=>F.has(x));if(n===1)return g?f1:m1;return `${ar(n)} ${n<11?(g?fp:mp):(g?fpl:mpl)}`};
+const kc=k=>{const c=k.map(x=>Array.isArray(x)?x[0]:x),gg=k.flatMap(x=>sub(x));return gc2(c,'ابن واحد','بنت واحدة','أبناء','بنات','ابناً','بنتاً')+(gg.length?` · ${gc2(gg,'حفيد واحد','حفيدة واحدة','أحفاد','حفيدات','حفيداً','حفيدةً')}`:'')};
+const sub=x=>Array.isArray(x)&&x[2]?x[2]:[];
+D.forEach(b=>{g2+=b[3].length;b[3].forEach(k=>{g3+=k[1].length;k[1].forEach(x=>g4+=sub(x).length)})});
+const F=new Set(['رقية','حصة','أمل','أشواق','فاطمة','شهد','غادة','ميمونة','بدور','جوري','ريما','راما','سارا','لارا','الجوهرة','عائشة','مضاوي','عبير','سماح','أروى','نجد','سمية','ملا','جنى','رؤى','دنا','منى','بارعة','أرين','ميس','لمار','رؤوم','فداء','منيرة','نورة','مهرة','فجر','زينة','جود','جنان','سرى','تولين','ريم','خزامى','سيرين','لينا','يارا','جمانة','شادن','رزان','ألين','ميلا','لتين','ألما','سهام','سميحة','سحر','سهى','دنيا','دينا','جودي','رسيل','أبرار','سيلا','لانا','دانة','غنى','ألماس','تماضر','سكينة','ميسون','ديما','هيفاء','فلوة','لمى','سارة','مشاعل','علياء']);
+let girls=0,boys=0;const nm=x=>Array.isArray(x)?x[0]:x;const cnt=x=>{F.has(nm(x))?girls++:boys++;sub(x).forEach(cnt)};
+D.forEach(b=>{cnt(b[0]);b[3].forEach(k=>{cnt(k[0]);k[1].forEach(cnt)})});
+document.getElementById('stats').innerHTML=[[D.length,'الأبناء'],[g2,'الأحفاد'],[g3,'أبناء الأحفاد'],[g4,'أحفاد الأحفاد'],[boys,'الأولاد'],[girls,'البنات'],[D.length+g2+g3+g4+3,'المجموع مع الجد والجدتين']].map(([v,l])=>`<div class="st"><b>${ar(v)}</b><span>${l}</span></div>`).join('');
+const tree=document.getElementById('tree');
+tree.innerHTML=D.map(([n,s,sp,kids,dec],i)=>{
+  const gc=kids.reduce((a,k)=>a+k[1].length,0);
+  const ct=kids.length?`${pl(kids.length,'ابن واحد','ابنان','أبناء','ابناً')}${gc?` · ${pl(gc,'حفيد واحد','حفيدان','أحفاد','حفيداً')}`:''}`:'';
+  const rip=dec?`<span class="sp"> · ${s==='f'?'رحمها':'رحمه'} الله</span>`:'';
+  const spl=sp?`<br><span class="sp">${s==='f'?'زوجها':'زوجته'} <span data-n>${esc(sp)}</span></span>`:'';
+  const body=kids.length?`<ul class="kids">${kids.map(([kn,gk,ks,km])=>`<li class="kid"><div class="kh"><span class="nr"><span class="n" data-n>${esc(kn)}</span>${gk.length?`<span class="kc">${kc(gk)}</span>`:''}</span>${km?`<small class="spz">${F.has(kn)?'والدتها':'والدته'} <span data-n>${esc(km)}</span></small>`:''}${ks?`<small class="spz">${ks.includes(' ، ')?'زوجاته':F.has(kn)?'زوجها':'زوجته'} <span data-n>${esc(ks)}</span></small>`:''}</div>${gk.length?`<span class="gk"><em class="gl">${kl(kn,gk)} ←</em><span class="cl">${gk.map(x=>Array.isArray(x)?`<span class="gw"><b data-n>${esc(x[0])}</b>${x[1]?`<small class="gsp">${F.has(x[0])?'زوجها':'زوجته'} <i data-n>${esc(x[1])}</i></small>`:''}${sub(x).length?`<small class="gsp">${kl(x[0],sub(x))} : ${sub(x).map(y=>`<i data-n>${esc(y)}</i>`).join(' ، ')}</small>`:''}</span>`:`<span data-n>${esc(x)}</span>`).join('')}</span></span>`:''}</li>`).join('')}</ul>`:'';
+  return `<li><details class="br"><summary><span class="no">${ar(i+1)}</span><span><span class="nm" data-n>${esc(n)}</span>${rip}${spl}</span><span class="ct">${ct}${kids.length?`<i aria-hidden="true">▾</i>`:``}</span></summary>${body}</details></li>`;
+}).join('');
+const lines=g=>{const t=[...g.children].map(c=>Math.round((c.offsetTop+c.offsetHeight/2)/8));const u=[...new Set(t)];return{n:u.length,last:t.filter(x=>x===u[u.length-1]).length}};
+const bal=g=>{g.style.maxWidth='';g.classList.remove('fit');if(!g.offsetParent)return;let r=lines(g);if(r.n>1&&g.children.length<=5&&!g.querySelector('.gw')){g.classList.add('fit');if(lines(g).n===1)return;g.classList.remove('fit')}if(r.n<2||r.last>1)return;const n0=r.n;let w=g.clientWidth;for(let i=0;i<60;i++){w-=6;g.style.maxWidth=w+'px';r=lines(g);if(r.n>n0){g.style.maxWidth=(w+6)+'px';break}if(r.last>1)break}if(lines(g).last<2)g.style.maxWidth=''};
+const balAll=root=>(root||tree).querySelectorAll('.cl').forEach(bal);
+tree.addEventListener('toggle',e=>{if(e.target.open)balAll(e.target)},true);
+let rt;const kro=new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(()=>balAll(),120)});kro.observe(tree);
+if(document.fonts)document.fonts.ready.then(()=>balAll());
+const all=[...tree.querySelectorAll('details')];
+document.getElementById('openAll').addEventListener('click',()=>all.forEach(d=>d.open=true));
+document.getElementById('closeAll').addEventListener('click',()=>all.forEach(d=>d.open=false));
+const q=document.getElementById('q'),empty=document.getElementById('empty');
+q.addEventListener('input',()=>{
+  const v=norm(q.value);let any=false;
+  tree.querySelectorAll('[data-n]').forEach(e=>e.classList.toggle('hit',!!v&&norm(e.textContent).includes(v)));
+  tree.querySelectorAll('.kid').forEach(k=>k.classList.toggle('dim',!!v&&!k.querySelector('.hit')));
+  tree.querySelectorAll(':scope>li').forEach(li=>{
+    const h=!!li.querySelector('.hit');
+    li.style.display=!v||h?'':'none';
+    if(v)li.querySelector('details').open=!!li.querySelector('.kids .hit');
+    if(h)any=true;
+  });
+  empty.style.display=v&&!any?'block':'none';
+});
+}
+</script>
+</body>
+</html>
